@@ -1,6 +1,6 @@
 const { defineConfig, devices } = require('@playwright/test');
 
-const baseURL = process.env.BASE_URL || 'http://127.0.0.1:80';
+const baseURL = process.env.BASE_URL || 'http://127.0.0.1:8080';
 const target = new URL(baseURL);
 const allowedHosts = new Set(['127.0.0.1', 'localhost', '::1']);
 if (!allowedHosts.has(target.hostname)) {
